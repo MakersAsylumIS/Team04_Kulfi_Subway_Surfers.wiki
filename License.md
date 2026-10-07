@@ -19,7 +19,8 @@ This work is licensed under a [Creative Commons Attribution 4.0 International Li
 | Licence | Covers |
 |---|---|
 | **MIT** | Everything in `Code/`: the web app, the pet's firmware, the pet screen lab and media tools, the scripts |
-| **CERN-OHL-S-2.0** | `Electronics/` and `CAD/`: the circuit, wiring and the enclosure |
+| **CERN-OHL-S-2.0** | `Electronics/`: the circuit and wiring |
+| **CC BY-NC** | `CAD/`: the enclosure, adapted from [ESP32 D1 Mini Snap-Together Case](https://www.printables.com/model/84791-esp32-d1-mini-snap-together-case) by bkgoodman (CC BY-NC), so it keeps that licence: credit, non-commercial |
 | **CC BY 4.0** | The documentation, this wiki, photos and videos, the pet's face artwork and the team's animation |
 
 Third-party libraries, fonts and map data keep their own licences (React, Leaflet, OpenStreetMap,

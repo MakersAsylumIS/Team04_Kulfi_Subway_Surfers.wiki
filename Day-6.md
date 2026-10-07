@@ -6,7 +6,8 @@
 Give the pet a body, and work out what its screen should look like.
 
 ### What we did
-- **3D printed the enclosure**, a base and a front, in **three iterations** before it was right.
+- **3D printed the enclosure**, a base and a front, in **three iterations** before it was right,
+  building on bkgoodman's [ESP32 D1 Mini Snap-Together Case](https://www.printables.com/model/84791-esp32-d1-mini-snap-together-case) (CC BY-NC).
   The latest files are [`base_v2.stl`](https://github.com/MakersAsylumIS/Team04_Kulfi_Subway_Surfers/blob/main/CAD/base_v2.stl)
   and [`front_v3.stl`](https://github.com/MakersAsylumIS/Team04_Kulfi_Subway_Surfers/blob/main/CAD/front_v3.stl)
   (see [Circuit & CAD Files](Circuit-&-CAD-Files)).

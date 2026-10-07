@@ -38,8 +38,13 @@ flowchart LR
 
 ## 🧩 CAD Files
 
-The pet's enclosure: a two-part shell, 3D printed on day 6 over three iterations. The latest
-versions:
+The pet's enclosure: a two-part shell, 3D printed on day 6 over three iterations.
+
+**Built on:** [ESP32 D1 Mini Snap-Together Case](https://www.printables.com/model/84791-esp32-d1-mini-snap-together-case) by [bkgoodman](https://www.printables.com/@bkgoodman_108348) on Printables,
+licensed [CC BY-NC](https://creativecommons.org/licenses/by-nc/4.0/). We adapted its snap-together design to fit our board, screen and
+speaker, so our enclosure files are shared under the same terms (attribution, non-commercial).
+
+The latest versions:
 
 | File | Part | Outline (as modelled) |
 |---|---|---|
