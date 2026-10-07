@@ -1,78 +1,52 @@
-# 📘 IS Project Documentation Template
+# 📘 Play it Forward: stories of the places you pass
 
-Welcome! This template will help you document your project clearly and effectively for review, collaboration, and open sharing.
+**MAKER'S ASYLUM + KULFI Play it Forward (PiF) Partnership · 2026 Week 40 · Cohort 06 · Team: SUBWAY SURFERS**
 
-Please follow the structure below step-by-step and update each section with your project details.
-All your documentation should be updated in this GitHub repo itself
+> *We cross paths with thousands of people and hundreds of places every day, and know almost
+> nothing about any of them.*
 
----
-# READ THIS FIRST
+**Play it Forward** is a location-triggered story app for Mumbai commuters. As you travel, it
+notices the places you're passing and plays a short story about each one: what was there before
+the road, what happened there, what everyone walks past every day.
 
-# 📘 Welcome to the IS Project Documentation Template!
+It comes with an optional companion, **the pet**: a small object built on an ESP32 audio board
+with a colour screen, a speaker and an SD card. It pairs with the phone over Bluetooth, plays the
+stories itself, shows where you are, and has a face that reacts to you.
 
-Hey there! 👋
-
-This repository is your home for documenting your **Innovation School Project** and starting your **maker portfolio**.  
-You’ll be using the **GitHub Wiki** to update all your project details in a structured format.
-
----
-
-## 🧠 What to Do First
-
-Start by writing a **brief introduction** to your project in the [Project Details Wiki Page](Project-Details)
-
-🔹 Title of your Project  
-🔹 What problem are you solving?  
-🔹 What’s your proposed solution?  
-🔹 Any additional details you may wish to add.  
-🔹 TLDR; - A short description of you project in 140 characters.  
-
-These details help others quickly understand what your project is about.
-
-Click on Project Details in the Side Bar, and then the EDIT button at the top right (next to the green NEW PAGE button). You can make the edits directly from within your browser.
+![The pet: circuit](https://github.com/MakersAsylumIS/Team04_Kulfi_Subway_Surfers/raw/main/Electronics/pet-circuit.png)
 
 ---
 
-## 🛠 Where to Document Everything Else
+## 🗺️ This wiki
 
-We’ve already created a standard set of **Wiki pages** for your project in this repository — you just need to **update them with your project information**.
+| Page | What's there |
+|---|---|
+| [Project Details](Project-Details) | The problem, our solution, and how it works |
+| [Bill of Materials](Bill-of-Materials-(BOM)) | Every part in the pet |
+| [Circuit & CAD Files](Circuit-&-CAD-Files) | The circuit diagram, wiring, and the 3D-printed enclosure |
+| [License](License) | MIT, CERN-OHL-S-2.0, CC BY 4.0 |
+| [Day 1](Day-1) – [Day 6](Day-6) | Our build-week diary at Makers Asylum, Goa |
 
-Each section is ready with headings like:
+## 📂 In the repository
 
-* Home
-* Project Details
-* Bill of Materials
-* Circuit & CAD Files
-* SDG Goals Associated
-* Media Gallery
-* License
+| | |
+|---|---|
+| [Code](https://github.com/MakersAsylumIS/Team04_Kulfi_Subway_Surfers/tree/main/Code) | The app, the pet's firmware, the pet screen lab and media tools |
+| [Documentation](https://github.com/MakersAsylumIS/Team04_Kulfi_Subway_Surfers/tree/main/Documentation) | Guides for every part, plus the [engineering log](https://github.com/MakersAsylumIS/Team04_Kulfi_Subway_Surfers/blob/main/Documentation/ENGINEERING-LOG.md), [research](https://github.com/MakersAsylumIS/Team04_Kulfi_Subway_Surfers/blob/main/Documentation/RESEARCH.md), [decisions](https://github.com/MakersAsylumIS/Team04_Kulfi_Subway_Surfers/blob/main/Documentation/DECISIONS.md) and [troubleshooting](https://github.com/MakersAsylumIS/Team04_Kulfi_Subway_Surfers/blob/main/Documentation/TROUBLESHOOTING.md) |
+| [Electronics](https://github.com/MakersAsylumIS/Team04_Kulfi_Subway_Surfers/tree/main/Electronics) | Circuit, wiring, pin budget |
+| [CAD](https://github.com/MakersAsylumIS/Team04_Kulfi_Subway_Surfers/tree/main/CAD) | The enclosure (STL) |
+| [BOM.csv](https://github.com/MakersAsylumIS/Team04_Kulfi_Subway_Surfers/blob/main/BOM.csv) | Bill of materials |
 
-Please **do not delete or change the headings** — just replace the content under each.
+## 🚦 Status
 
----
+| | |
+|---|---|
+| ✅ | App: real GPS and simulated journeys, map, stories, pairing with the pet |
+| ✅ | Pet: plays stories from its SD card on the app's command; place and progress on screen; a face with seven moods; three buttons |
+| ✅ | Pet screen lab (design the pet's screen live over USB) and media dashboard (videos on the SD card) |
+| 🔧 | Enclosure: base and front printed, three iterations |
+| ⏳ | Real stories (text, recordings, sources), battery and power switch |
 
-## 📚 How to Edit the GitHub Wiki Pages
+## 👥 Team
 
-Follow these official GitHub help guides to learn how to edit your Wiki pages:
-
-🔗 [How to Add or Edit Wiki Pages](https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages)  
-🔗 [How to Format and Save Content in Wikis](https://docs.github.com/en/communities/documenting-your-project-with-wikis/editing-wiki-content)
-
----
-
-## 📸 Visual Guide (Optional)
-
-If you’re unsure where the Wiki tab is:  
-📍 It’s on the top-right area of the repository (next to Code, Issues, Pull Requests).
-
-You’ll find your project listed there. Click on it, then click **“Edit”** to begin updating.
-
----
-
-## 🤝 Need Help?
-
-If you're confused at any step:
-- Ask your mentor or coordinator
-- Or drop a message in our Discord/WhatsApp support group
-
-Let’s build something awesome! 🚀
+**Gayatri Sapre, Avantika Rikhye, Aarya Rokade** · Mentor: **Kushal**
