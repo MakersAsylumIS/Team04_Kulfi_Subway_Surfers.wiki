@@ -1,5 +1,5 @@
 ## Project Title
-**Play it Forward: stories of the places you pass**
+**Jam: stories of the places you pass**
 
 A location-triggered story app for Mumbai commuters, with an optional companion object, "the pet".
 ___
